@@ -1,0 +1,104 @@
+Q:Comment definissez-vous une fonction en Python?
+A. func()
+B. define()
+C. function()
+D. def()
+R:D. def()
+
+Q:Quelle methode est utilisee pour ajouter un element a la fin d'une liste en Python?
+A. add()
+B. insert()
+C. append()
+D. extend()
+R:C
+
+Q:Quelle methode en Python est utilisee pour supprimer le dernier element d'une liste?
+A. pop()
+B. remove()
+C. erase()
+D. delete()
+R:A
+
+Q:Quelle methode est utilisee pour trouver la longueur d'une liste en Python?
+A. size()
+B. count()
+C. length()
+D. len()
+R:D
+
+Q:Comment ouvrez-vous un fichier en Python?
+A. open_file()
+B. load_file()
+C. open()
+D. read_file()
+R:C
+
+Q:Quelle methode est utilisee pour lire le contenu d'un fichier en Python?
+A. read()
+B. get_contents()
+C. load()
+D. fetch()
+R:A
+
+Q:Quelle methode en Python est utilisee pour convertir une chaine de caracteres en minuscules?
+A. to_lower()
+B. lower()
+C. lowercase()
+D. casefold()
+R:B
+
+Q:Quelle methode est utilisee pour concatener deux chaines de caracteres en Python?
+A. join()
+B. merge()
+C. concat()
+D. +
+R:A
+
+Q:Quelle methode en Python est utilisee pour diviser une chaine de caracteres en une liste de sous-chaines?
+A. split()
+B. explode()
+C. slice()
+D. divide()
+R:A
+
+Q:Comment verifiez-vous l'existence d'une cle dans un dictionnaire en Python?
+A. check()
+B. exists()
+C. contains()
+D. in
+R:D
+
+Q:Quelle methode est utilisee pour ajouter une paire cle-valeur a un dictionnaire en Python?
+A. add()
+B. insert()
+C. put()
+D. update()
+R:D
+
+Q:Quelle methode est utilisee pour supprimer une cle specifique d'un dictionnaire en Python?
+A. delete_key()
+B. remove_key()
+C. del()
+D. pop()
+R: C
+
+Q:Comment verifiez-vous le type de donnees d'une variable en Python?
+A. type_of()
+B. typeof()
+C. type()
+D. data_type()
+R:C
+
+Q:Quelle methode est utilisee pour arrondir un nombre a virgule flottante a un nombre specifique de decimales en Python?
+A. round()
+B. round_to()
+C. round_dec()
+D. truncate()
+R:A
+
+Q:Quelle methode en Python est utilisee pour obtenir la valeur maximale dans une liste?
+A. maximum()
+B. max_value()
+C. max()
+D. largest()
+R:C
